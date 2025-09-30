@@ -1,3 +1,6 @@
+*{
+    margin: 0%;
+}
 .eu{
     text-align: center;
     margin-left: 25px;
@@ -15,13 +18,11 @@ nav{
 h2{
     text-align: center;
 }
-.eu{
-    width:500;
-    display: inline-block;
-    top: 20px;
-}
 #euu{
     border-radius: 20px;
+    display: inline-block;
+    margin-top: 20px;
+    margin-left: 20pg;
 }
 #rp{
     display: inline-block;
@@ -46,4 +47,15 @@ h2{
 .gestao{
     border-radius: 20px;
     background-position: center;
+    height: 500px;
+    margin: 200px;
+.dev{
+    border-radius: 20px;
+    background-position: center;
+}
+.eu{
+
+}
+.th{
+    border-radius: 20px;
 }

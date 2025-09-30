@@ -1,0 +1,82 @@
+*{
+    margin: 0%;
+}
+nav{
+    background-color: #99907f;
+    margin-top: 35px;
+    }
+    #rp{
+        display: inline-block;
+        margin-right: 200px;
+    }
+    #sbr{
+        display: inline-block;
+        margin-right: 200px;
+    }
+    #hbl{
+        display: inline-block;
+        margin-right: 200px;
+    }
+    #prj{
+        display: inline-block;
+        margin-right: 200px;
+    }
+    #ctt{
+        display: inline-block;
+        margin-right: 20px;
+    }
+#sobre{
+    width: 1400px;
+    height: 700px;
+    background-color: #c6bca8;
+    display: inline-block;
+
+}
+#foto-perfil{
+    width: 500px;
+    height: 400px;
+    display: inline-block;
+    border-radius: 500px;
+   
+}
+#sobre-mim{
+    width: 700px;
+    display: inline-block;
+    font-size: 2em;
+ 
+}
+
+#euu{
+    width: 300px;
+    margin-left: 100px;
+    margin-top: 50px;
+}
+.habilidade-p{
+    display: inline-block;
+    width: 200px;
+    margin: 80px;
+    border-radius: 20px;
+    
+}
+h5{
+    text-align: center;
+}
+.habilidade-pp{
+    text-align: center;
+    display: inline-block;
+    margin: 80px;
+    margin-left: 250px;
+}
+.habilidade-pss{
+    text-align: center;
+    display: inline-block;
+    margin: 70px;
+    margin-left: 100px;
+}
+#habilidades{
+    background-color: #c6bca8;
+}
+h2{
+    text-align: center;
+    background-color: rgb(104, 58, 58);
+}
